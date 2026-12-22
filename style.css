@@ -11,3 +11,23 @@
 @media(max-width:900px){.header{height:76px;padding:0 5vw}.brand{min-width:0}.nav{gap:20px}.header-call span{display:none}.hero-content{padding-left:7vw;padding-right:7vw}.hero-caption{left:7vw;right:7vw}.section-wrap{padding:100px 7vw}.intro-layout,.coverage-layout{gap:5vw}.image-break{grid-template-columns:1fr 1fr}.image-break-photo{min-height:460px}.image-break-copy{padding:55px 6vw}.footer{padding-inline:6vw}}
 @media(max-width:680px){html{scroll-padding-top:76px}.concept-ribbon{height:auto;min-height:28px;padding:6px 5vw;font-size:7px;gap:10px}.concept-ribbon span:last-child{text-align:right}.header{height:70px}.brand-mark{width:37px;height:37px}.brand-type strong{font-size:11px}.brand-type small{font-size:7px}.nav{display:none;position:absolute;top:70px;left:0;right:0;padding:12px 6vw 22px;background:var(--white);border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:0}.nav.is-open{display:flex}.nav a{width:100%;padding:13px 0;border-bottom:1px solid var(--line)}.header-call{display:none}.menu-toggle{display:block}.hero{min-height:700px;min-height:calc(100svh - 98px);align-items:flex-end}.hero-photo{background-position:58% center}.hero-overlay{background:linear-gradient(0deg,rgba(8,17,25,.93),rgba(8,17,25,.58) 58%,rgba(8,17,25,.15))}.hero-content{padding:140px 7vw 95px}.hero h1{font-size:clamp(56px,15vw,84px);margin:27px 0 18px}.hero-intro{font-size:13px;max-width:390px}.hero-actions{align-items:flex-start;flex-direction:column;gap:20px}.button{min-width:215px}.hero-caption{bottom:20px;font-size:7px}.hero-side-note{display:none}.section-wrap{padding:82px 7vw}.intro-layout,.coverage-layout{grid-template-columns:1fr;gap:28px;margin-top:30px}.intro h2,.services h2,.coverage h2,.contact h2{font-size:clamp(42px,11vw,58px)}.intro-lead{font-size:16px}.section-topline{align-items:flex-start;gap:18px;flex-direction:column}.section-topline>p{max-width:280px}.services-heading{margin:32px 0}.services-note{text-align:left}.service-row{grid-template-columns:28px 1fr 24px;gap:12px;padding:22px 0}.service-row h3{font-size:23px}.service-row p{font-size:11px;max-width:300px}.services-end{align-items:flex-start;flex-direction:column;gap:8px}.image-break{grid-template-columns:1fr}.image-break-photo{min-height:300px}.image-break-copy{padding:55px 7vw 65px}.image-break-copy p{font-size:34px}.contact{min-height:560px}.contact-inner{width:86%;padding:85px 0}.contact h2{margin:28px 0 18px}.footer{grid-template-columns:1fr 1fr;padding:38px 7vw 24px}.footer>p{display:none}.footer>a:not(.brand){font-size:11px}.footer-bottom{flex-wrap:wrap;line-height:1.6}.mobile-call{display:block;position:fixed;z-index:30;bottom:0;left:0;right:0;padding:9px 5vw calc(9px + env(safe-area-inset-bottom));background:rgba(11,21,31,.97);border-top:1px solid rgba(255,255,255,.12)}.mobile-call a{display:flex;justify-content:space-between;align-items:center;color:white;gap:12px}.mobile-call span{font-size:10px;color:#c1c9cd}.mobile-call strong{font-size:12px;color:#efaa84}.footer{padding-bottom:100px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+
+/* Blue Dragon — tactile service craft and copper detail */
+:root{--ink:#111b24;--ink-2:#1d2d39;--paper:#f4f1ea;--white:#fffdf8;--copper:#bd7048;--copper-light:#e0a17d;--muted:#6b7479;--line:rgba(17,27,36,.16)}
+body{background:var(--paper);color:var(--ink)}
+.concept-ribbon{background:#09131c}.header{background:#fffdf8}
+.brand-mark{border-radius:4px;background:#111b24}
+.nav a:hover{color:var(--copper)}
+.hero{min-height:min(820px,calc(100svh - 116px));background:#111b24}
+.hero-overlay{background:linear-gradient(90deg,rgba(8,16,23,.94),rgba(8,16,23,.7) 48%,rgba(8,16,23,.12))}
+.hero h1{font-size:clamp(62px,8vw,110px);letter-spacing:-.055em}
+.hero h1 em{color:#e0a17d}
+.button-copper{background:#bd7048}.button-copper:hover{background:#a65d39}
+.intro h2,.coverage h2{font-size:clamp(46px,5.5vw,76px)}
+.services{background:#e8e5dd}
+.service-row h3{font-size:28px}
+.image-break{background:#111b24}
+.contact-shade{background:linear-gradient(90deg,rgba(8,16,23,.94),rgba(8,16,23,.7) 56%,rgba(8,16,23,.2))}
+.footer{background:#09131c}
+@media(max-width:680px){.hero h1{font-size:clamp(56px,15vw,84px)}}
