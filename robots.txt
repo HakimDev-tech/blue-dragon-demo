@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hakimdev-tech.github.io/blue-dragon-demo/sitemap.xml
