@@ -3,92 +3,289 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101d2a">
+  <meta name="theme-color" content="#080b10">
   <meta name="description" content="A fictional residential plumbing website concept by HK Labs. Illustrative services and locations; not a real contractor.">
   <link rel="canonical" href="https://hakimdev-tech.github.io/blue-dragon-demo/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Blue Dragon Plumbing — Website Concept">
-  <meta property="og:description" content="A fictional residential plumbing website concept by HK Labs.">
+  <meta property="og:description" content="A fictional residential plumbing website concept by HK Labs featuring an obsidian/cobalt system and interactive WebGL water shader.">
   <meta property="og:url" content="https://hakimdev-tech.github.io/blue-dragon-demo/">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=85">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&amp;fit=crop&amp;w=1200&amp;q=85">
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=2200&q=90">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&amp;fit=crop&amp;w=2200&amp;q=90">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <title>Blue Dragon Plumbing — Website Concept</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CreativeWork",
+    "name": "Blue Dragon Plumbing — Website Concept",
+    "description": "Independent residential plumbing website concept by HK Labs. Fictional brand and illustrative content.",
+    "url": "https://hakimdev-tech.github.io/blue-dragon-demo/",
+    "creator": {
+      "@type": "Organization",
+      "name": "HK Labs",
+      "url": "https://hk-labs.vercel.app/"
+    }
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="concept-ribbon"><span>Independent website concept</span><span>Fictional business · Illustrative details · No service enquiries</span></div>
+
+  <div class="concept-ribbon">
+    <span>Independent website concept</span>
+    <span>Fictional business · Illustrative details</span>
+  </div>
 
   <header class="header" id="top">
     <a class="brand" href="#top" aria-label="Blue Dragon Plumbing home">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 30c7-2 10-12 17-12 5 0 7 6 12 6 2 0 4-1 6-3M9 36c7-2 12-7 17-7 5 0 7 4 12 4"/><path d="M15 12c4-5 12-7 19-4"/></svg></span>
-      <span class="brand-type"><strong>BLUE DRAGON</strong><small>PLUMBING · AUSTIN, TX</small></span>
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+          <path d="M5 18c4-5 8-5 11 0s7 5 11 0" stroke="url(#bd-wave)" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M7 11.5c3.5-3.5 7-3.5 9.5 0s6 3.5 8.5 0" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+          <defs>
+            <linearGradient id="bd-wave" x1="5" y1="18" x2="27" y2="18" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#2f6bff"/>
+              <stop offset="1" stop-color="#7dd3fc"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span class="brand-type">
+        <strong>BLUE DRAGON</strong>
+        <small>PLUMBING · AUSTIN CONCEPT</small>
+      </span>
     </a>
+
     <nav class="nav" id="site-nav" aria-label="Main navigation">
-      <a href="#services">Services</a><a href="#approach">Our approach</a><a href="#coverage">Service area</a><a href="#contact">Contact</a>
+      <a href="#services">Services</a>
+      <a href="#approach">Approach</a>
+      <a href="#coverage">Service area</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <a class="header-call" href="https://hakimtech.vercel.app/contact"><span>Website enquiry</span><strong>Discuss a similar website ↗</strong></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span></button>
+
+    <a class="header-cta" href="https://hakimtech.vercel.app/contact">Discuss a similar website ↗</a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span></span>
+      <span></span>
+    </button>
   </header>
 
   <main id="main">
     <section class="hero">
       <div class="hero-photo" role="img" aria-label="Plumbing professional working on residential pipework"></div>
-      <div class="hero-overlay"></div>
-      <div class="hero-content">
-        <p class="eyebrow"><span class="eyebrow-line"></span> Residential plumbing · Austin, Texas</p>
+      <canvas id="hero-shader" class="hero-shader" aria-hidden="true"></canvas>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="wrap hero-content">
+        <p class="eyebrow">Residential plumbing · Austin concept</p>
         <h1>Good work.<br><em>Flowing properly.</em></h1>
-        <p class="hero-intro">From a persistent leak to a water heater that needs attention, get clear answers about the plumbing in your home.</p>
-        <div class="hero-actions"><a class="button button-copper" href="https://hakimtech.vercel.app/contact">Discuss a similar website <span>↗</span></a><a class="hero-text-link" href="#services">Explore services <span>↓</span></a></div>
-        <div class="hero-caption"><span>01 / 04</span><span>Practical plumbing for the place you call home</span></div>
+        <p class="hero-intro">
+          From a persistent leak to a water heater that needs attention, homeowners deserve clear answers, disciplined workmanship, and zero guesswork.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://hakimtech.vercel.app/contact">
+            <span>Discuss a similar website</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button button-ghost" href="#services">
+            <span>Explore services</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span>01 / CLEAR SCOPE</span>
+          <span>02 / RESIDENTIAL SYSTEMS</span>
+          <span>03 / HONEST CONCEPT</span>
+        </div>
       </div>
-      <div class="hero-side-note"><span>BLUE DRAGON</span><span>HOME SERVICE CONCEPT</span></div>
     </section>
 
-    <section class="intro section-wrap" id="approach">
-      <div class="section-index">01 <span>— THE APPROACH</span></div>
-      <div class="intro-layout"><h2>When something<br>goes wrong, <em>clarity</em><br>comes first.</h2><div class="intro-copy"><p class="intro-lead">Plumbing issues rarely arrive at a convenient time. Understanding what is happening — and what needs to happen next — should be straightforward.</p><p>This concept puts the essentials up front: the work covered, the areas served and a direct way to get in touch. No inflated promises. Just useful information, presented with care.</p><a class="inline-link" href="#contact">Discuss a similar website <span>↗</span></a></div></div>
-    </section>
-
-    <section class="services section-wrap" id="services">
-      <div class="section-topline"><div class="section-index">02 <span>— WHAT WE HANDLE</span></div><p>Residential plumbing, from everyday repairs to essential replacements.</p></div>
-      <div class="services-heading"><h2>Four ways to<br><em>get things flowing.</em></h2><span class="services-note">Illustrative service information<br>for website design demonstration.</span></div>
-      <div class="service-list">
-        <article class="service-row"><span class="service-no">A</span><div><h3>Leak repair</h3><p>Help with leaking faucets, visible pipe leaks and common household water issues.</p></div><span class="service-symbol">↗</span></article>
-        <article class="service-row"><span class="service-no">B</span><div><h3>Drain cleaning</h3><p>Clear slow or blocked kitchen, bathroom and household drains.</p></div><span class="service-symbol">↗</span></article>
-        <article class="service-row"><span class="service-no">C</span><div><h3>Water heaters</h3><p>Residential water heater troubleshooting, repair and replacement.</p></div><span class="service-symbol">↗</span></article>
-        <article class="service-row"><span class="service-no">D</span><div><h3>Fixture repair</h3><p>Repair and replacement for faucets, toilets and everyday plumbing fixtures.</p></div><span class="service-symbol">↗</span></article>
+    <section class="approach" id="approach">
+      <div class="wrap">
+        <div class="section-kicker">
+          <span>01 — THE APPROACH</span>
+          <span>CLARITY BEFORE WORK BEGINS</span>
+        </div>
+        <div class="approach-grid">
+          <h2>When something goes wrong, <em>clarity</em> comes first.</h2>
+          <div class="approach-copy">
+            <p class="approach-lead">
+              Plumbing issues rarely arrive at a convenient time. Understanding what is happening—and what needs to happen next—should be straightforward.
+            </p>
+            <p>
+              This independent website concept puts the essentials up front: the work covered, illustrative service areas, and a clean inquiry path designed for real-world local-service businesses.
+            </p>
+            <a class="inline-link" href="#services">Inspect service breakdown <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
       </div>
-      <div class="services-end"><span>Not sure what you need?</span><a class="inline-link" href="https://hakimtech.vercel.app/contact">Discuss a similar website <span>↗</span></a></div>
     </section>
 
-    <section class="image-break">
-      <div class="image-break-photo" role="img" aria-label="Carefully finished residential utility and interior detail"></div>
-      <div class="image-break-copy"><span class="eyebrow">THE DETAILS MATTER</span><p>Thoughtful work starts with understanding the problem — not guessing at the solution.</p><span class="image-break-rule"></span><small>A CLEARER SERVICE EXPERIENCE</small></div>
+    <section class="services" id="services">
+      <div class="wrap">
+        <div class="section-kicker dark-kicker">
+          <span>02 — RESIDENTIAL SERVICES</span>
+          <span>INTERACTIVE SYSTEM OVERVIEW</span>
+        </div>
+        <div class="services-head">
+          <h2>Four ways to <em>get things flowing.</em></h2>
+          <p>Illustrative residential service scope demonstrating how a trade business can present technical work clearly.</p>
+        </div>
+
+        <div class="service-tabs" role="tablist" aria-label="Residential plumbing services">
+          <button class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="panel-leak" id="tab-leak" data-tab="leak">Leak repair</button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-drain" id="tab-drain" data-tab="drain">Drain cleaning</button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-heater" id="tab-heater" data-tab="heater">Water heaters</button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-fixture" id="tab-fixture" data-tab="fixture">Fixture repair</button>
+        </div>
+
+        <div class="service-panels">
+          <article class="service-panel is-active" id="panel-leak" role="tabpanel" aria-labelledby="tab-leak">
+            <div>
+              <span class="panel-index">SERVICE A / DIAGNOSTIC &amp; REPAIR</span>
+              <h3>Leak repair</h3>
+              <p>Focused troubleshooting for leaking faucets, exposed pipe joints, under-sink drips, and everyday household water loss before it turns into structural damage.</p>
+            </div>
+            <ul class="panel-list">
+              <li>Visible supply-line and shutoff valve leaks</li>
+              <li>Faucet cartridge and packing replacements</li>
+              <li>Under-sink trap and compression fitting fixes</li>
+            </ul>
+          </article>
+
+          <article class="service-panel" id="panel-drain" role="tabpanel" aria-labelledby="tab-drain" hidden>
+            <div>
+              <span class="panel-index">SERVICE B / FLOW RESTORATION</span>
+              <h3>Drain cleaning</h3>
+              <p>Methodical clearing for slow or blocked kitchen, bathroom, and utility drains—prioritizing safe mechanical clearing over harsh chemical quick fixes.</p>
+            </div>
+            <ul class="panel-list">
+              <li>Kitchen sink and disposal line clearing</li>
+              <li>Shower, tub, and lavatory trap maintenance</li>
+              <li>Branch line flow checks and preventative care</li>
+            </ul>
+          </article>
+
+          <article class="service-panel" id="panel-heater" role="tabpanel" aria-labelledby="tab-heater" hidden>
+            <div>
+              <span class="panel-index">SERVICE C / HOT WATER SYSTEMS</span>
+              <h3>Water heaters</h3>
+              <p>Inspection, troubleshooting, and planned replacement guidance for residential tank and tankless hot water units when efficiency drops.</p>
+            </div>
+            <ul class="panel-list">
+              <li>Pilot, thermostat, and pressure-relief checks</li>
+              <li>Sediment flushing and anode rod assessment</li>
+              <li>Clear scope comparisons for unit replacement</li>
+            </ul>
+          </article>
+
+          <article class="service-panel" id="panel-fixture" role="tabpanel" aria-labelledby="tab-fixture" hidden>
+            <div>
+              <span class="panel-index">SERVICE D / EVERYDAY HARDWARE</span>
+              <h3>Fixture repair</h3>
+              <p>Clean installation and repair for everyday household fixtures—ensuring tight seals, steady pressure, and hardware that feels solid in daily use.</p>
+            </div>
+            <ul class="panel-list">
+              <li>Kitchen and bathroom faucet upgrades</li>
+              <li>Toilet fill valve, flapper, and wax-ring service</li>
+              <li>Supply hose and angle-stop replacements</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <span>A</span>
+            <h3>Leak repair</h3>
+            <p>Help with leaking faucets, visible pipe leaks, and common household water issues.</p>
+          </article>
+          <article class="service-card">
+            <span>B</span>
+            <h3>Drain cleaning</h3>
+            <p>Clear slow or blocked kitchen, bathroom, and household drains cleanly.</p>
+          </article>
+          <article class="service-card">
+            <span>C</span>
+            <h3>Water heaters</h3>
+            <p>Residential water heater troubleshooting, repair, and planned replacement.</p>
+          </article>
+          <article class="service-card">
+            <span>D</span>
+            <h3>Fixture repair</h3>
+            <p>Repair and replacement for faucets, toilets, and everyday plumbing fixtures.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section class="coverage section-wrap" id="coverage">
-      <div class="section-index">03 <span>— WHERE WE WORK</span></div>
-      <div class="coverage-layout"><h2>Rooted in<br><em>Central Texas.</em></h2><div class="coverage-copy"><p>Blue Dragon is a fictional residential plumbing brand used to demonstrate a local-service website. Location and service details are illustrative.</p><div class="location-list"><span>Austin</span><span>Georgetown</span><span>San Marcos</span><span>Nearby communities</span></div><p class="fine-print">Coverage shown here is illustrative and should be confirmed directly before a real service request.</p></div></div>
+    <section class="coverage" id="coverage">
+      <div class="wrap">
+        <div class="section-kicker dark-kicker">
+          <span>03 — ILLUSTRATIVE COVERAGE</span>
+          <span>CENTRAL TEXAS CONCEPT</span>
+        </div>
+        <div class="coverage-grid">
+          <div>
+            <h2>Rooted in <em>Central Texas.</em></h2>
+            <p class="coverage-note">
+              Blue Dragon is a fictional residential plumbing brand created to demonstrate local-service web architecture. Locations below are illustrative only.
+            </p>
+          </div>
+          <div class="location-list">
+            <span>Austin</span>
+            <span>Georgetown</span>
+            <span>San Marcos</span>
+            <span>Nearby communities</span>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section class="contact" id="contact">
-      <div class="contact-photo"></div><div class="contact-shade"></div>
-      <div class="contact-inner"><div class="section-index">04 <span>— GET IN TOUCH</span></div><h2>Let's get to<br><em>the source.</em></h2><p>This fictional plumbing concept is not an operating service. Contact HK Labs if you want a website with a similar level of clarity.</p><a class="button button-copper" href="https://hakimtech.vercel.app/contact">Discuss a similar website <span>↗</span></a><span class="contact-small">Austin, Texas · Residential plumbing</span></div>
+      <div class="wrap contact-inner">
+        <p class="eyebrow">04 — STUDIO CONCEPT</p>
+        <h2>Need a website built with <em>this level of precision?</em></h2>
+        <p>
+          This fictional plumbing concept is not an operating service. Contact HK Labs to discuss a custom website, redesign, or high-converting landing page for your business.
+        </p>
+        <a class="button button-primary" href="https://hakimtech.vercel.app/contact">
+          <span>Discuss a similar website</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+        <small>No fake phone numbers, addresses, or customer reviews are used in this concept.</small>
+      </div>
     </section>
   </main>
 
   <footer class="footer">
-    <a class="brand brand-footer" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M7 30c7-2 10-12 17-12 5 0 7 6 12 6 2 0 4-1 6-3M9 36c7-2 12-7 17-7 5 0 7 4 12 4"/><path d="M15 12c4-5 12-7 19-4"/></svg></span><span class="brand-type"><strong>BLUE DRAGON</strong><small>PLUMBING · AUSTIN, TX</small></span></a>
-    <p>Residential plumbing, presented with clarity.</p><a href="https://hakimtech.vercel.app/contact">Discuss a similar website ↗</a>
-    <div class="footer-bottom"><span>© <span id="year"></span> Blue Dragon Plumbing · Concept website</span><span>Fictional business. Not an official company website.</span><a href="https://hakimtech.vercel.app/" target="_blank" rel="noopener noreferrer">A website concept by HK Labs ↗</a><a href="#top">Back to top ↑</a></div>
+    <div class="wrap footer-top">
+      <a class="brand" href="#top" aria-label="Blue Dragon Plumbing home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="20" height="20" fill="none">
+            <path d="M5 18c4-5 8-5 11 0s7 5 11 0" stroke="#7dd3fc" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-type">
+          <strong>BLUE DRAGON</strong>
+          <small>PLUMBING · CONCEPT</small>
+        </span>
+      </a>
+      <a class="studio-credit" href="https://hakimtech.vercel.app/" target="_blank" rel="noopener noreferrer">
+        A website concept by HK Labs ↗
+      </a>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>© <span id="year"></span> Blue Dragon Plumbing · Fictional website concept</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
   </footer>
 
-  <div class="mobile-call"><a href="https://hakimtech.vercel.app/contact"><span>Discuss a similar website</span><strong>Discuss a similar website ↗</strong></a></div>
   <script src="script.js" defer></script>
 </body>
 </html>
